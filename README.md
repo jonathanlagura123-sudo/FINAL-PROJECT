@@ -41,50 +41,52 @@ Steps
 
 CLASS DIAGRAM
  <<interface>>
-                  Rentable
-        +---------------------------+
-        | + rent(days: int): double |
-        | + returnCar(): void       |
-        +---------------------------+
-                      ^
-                      | (implements)
-        +------------------------------------+
-        | <<abstract>> Car                   |
-        +------------------------------------+
-        | - carId: String                    |
-        | - model: String                    |
-        | - type: String                     |
-        | - dailyRate: double                |
-        | - status: String                   |
-        +------------------------------------+
-        | + calculateFee(days: int): double* |
-        | + getExtraCharge(): double*        |
-        | + rent(days: int): double          |
-        | + returnCar(): void                |
-        | + displayInfo(): void              |
-        | + isRented(): boolean              |
-        | # markRented(): void               |
-        +------------------------------------+
-             ^            ^             ^
-             | (extends)  | (extends)   | (extends)
-  +--------------+  +--------------+  +------------------+
-  | ToyotaGT86   |  | FordMustang  |  | SkylineGTRR34    |
-  +--------------+  +--------------+  +------------------+
-  | - handlingFee|  | - performance|  | - collector      |
-  |              |  |   Fee        |  |   Deposit        |
-  +--------------+  +--------------+  +------------------+
-  | + calculate  |  | + calculate  |  | + calculate      |
-  |   Fee(days)  |  |   Fee(days)  |  |   Fee(days)      |
-  +--------------+  +--------------+  +------------------+
+               +-----------------------------------+
+| <<interface>> Rentable            |
++-----------------------------------+
+| + rent(days: int): double         |
+| + returnCar(): void               |
++-----------------------------------+
+                  ^
+                  | (implements)
++-----------------------------------+
+| <<abstract>> Car                  |
++-----------------------------------+
+| - carId: String                   |
+| - model: String                   |
+| - type: String                    |
+| - dailyRate: double               |
+| - status: String                  |
++-----------------------------------+
+| + calculateFee(days: int): double*|
+| + getExtraCharge(): double*       |
+| + rent(days: int): double         |
+| + returnCar(): void               |
+| + displayInfo(): void             |
+| + isRented(): boolean             |
+| # markRented(): void              |
++-----------------------------------+
+         ^         ^         ^
+ (extends)|  (extends)|  (extends)|
++---------+ +---------+ +-----------+
+|ToyotaGT | |FordMust | |SkylineGT  |
+|  86     | |  ang    | |  RR34     |
++---------+ +---------+ +-----------+
+|-handling| |-perform-| |-collector |
+|  Fee    | |  anceFee| |  Deposit  |
++---------+ +---------+ +-----------+
+|+calcFee | |+calcFee | |+calcFee   |
+| (days)  | | (days)  | |  (days)   |
++---------+ +---------+ +-----------+
 
-        +------------------------------------+
-        | CarRentalApp                       |
-        +------------------------------------+
-        | + main(args: String[]): void       |
-        | - listCars(fleet: Car[]): void     |
-        | - findCarById(...): Car            |
-        | - processRental(...): void         |
-        +------------------------------------+
++-----------------------------------+
+| CarRentalApp                      |
++-----------------------------------+
+| + main(args: String[]): void      |
+| - listCars(fleet: Car[]): void   |
+| - findCarById(...): Car           |
+| - processRental(...): void        |
++-----------------------------------+
 
 
 Member Contributions
