@@ -88,13 +88,18 @@ Class Diagram
 
 
 
-Member Contributions
+ Member Contributions
 
-Assigned Classes & Responsibilities
+ Assigned Classes & Responsibilities
 
-Member 1 Jonathan B. Lagura
-Designed and implemented Rentable.java, abstract class Car.java, subclasses (ToyotaGT86.java, FordMustang.java, SkylineGTRR34.java), fee calculation logic, and class diagram.
+Member 1: Jonathan B. Lagura
 
-Member 2 Alexie Guardiano
-Designed and implemented CarRentalApp.java (startup array initialization, main menu loop, input validation, rental workflow, summary output) and README.md documentation.
+   Designed and implemented `Rentable.java`, abstract class `Car.java`, and subclass `ToyotaGT86.java`
+   Handled repository file uploads/updates (`CarRentalApp.java` and `README.md`)
+   
+Member 2: Alexie Guardiano
+
+   Designed and implemented vehicle subclasses `SkylineGTRR34.java` and `FordMustang.java`
+   Contributed to application workflow/logic (`CarRentalApp.java`—startup array initialization, main menu loop, input validation, rental workflow, and summary output) and `README.md` documentation
+   
 
