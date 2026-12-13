@@ -1,6 +1,6 @@
 Car Rental System
 
-A menu-driven Java console application for a specialty performance car rental shop, built for the IT-OOPROG21 final semester project.
+A menu-driven Java console application for a specialty performance car rental shop.
 
 Course: IT-OOPROG21 (Object-Oriented Programming)
 
